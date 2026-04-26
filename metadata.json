@@ -1,0 +1,6 @@
+{
+  "name": "XER AI",
+  "description": "A fully functional AI website and API built with React, Express, and the official Google Gen AI SDK, replacing a brittle web-scraping script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
